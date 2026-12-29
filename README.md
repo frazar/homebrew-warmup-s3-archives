@@ -1,10 +1,11 @@
-# Frazar Warmup-s3-archives
+# Homebrew tap `frazar/warmup-s3-archives`
 
-## How do I install packages?
+This tap was created for the purpose of allowing installing the [`warmup-s3-archives` software](https://gitlab.com/philipmw/warmup-s3-archives) using [`brew`](https://brew.sh/).
 
-`brew install frazar/warmup-s3-archives/<package>`
+## How do I install `warmup-s3-archives`?
 
-You can also run `brew tap frazar/warmup-s3-archives` and then install by name.
+`brew install frazar/warmup-s3-archives/warmup-s3-archives`
+
 If a formula and a cask share a name, use `brew install --cask` to select the cask.
 
 Or, in a `brew bundle` `Brewfile`:
